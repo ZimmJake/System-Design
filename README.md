@@ -1,4 +1,4 @@
-"# System-Design" 
+# System-Design
 
 ## Briefly summarize the DriverPass project. Who was the client? What type of system did they want you to design?
 DriverPass was a project for a driving instruction business that wanted an online system to manage student accounts, lesson scheduling, driving packages, practice tests, and training materials.
